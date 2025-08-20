@@ -1,0 +1,27 @@
+#Template for memory manipulation
+
+#Available data types:
+#	I8
+#	I16
+#	I32
+#	I64
+#	U8
+#	U16
+#	U32
+#	U64
+#	R32
+#	R64	
+
+#seperate decalration and definition
+
+66.6 .
+
+U8 var_s_1
+
+var_s_1 | 12
+
+R32 var_s_2 | 5.5
+
+if (var_s_1 ~ 12) {
+	44 .	
+}
